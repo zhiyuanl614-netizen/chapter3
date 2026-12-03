@@ -1,0 +1,464 @@
+{
+  "IEEE30": {
+    "capability_audit": {
+      "static": {
+        "saved_original_requested_capability_violations": 0,
+        "replay_recorded_exceedances": 0,
+        "max_replayed_power_minus_cap_MW": 0.0,
+        "at_s": 0,
+        "requested_power_MW": 60.968999999999994,
+        "physical_cap_MW": 60.968999999999994,
+        "replay_stop": "scheduled_shutdown",
+        "max_abs_replay_power_difference_MW": 0.0
+      },
+      "dynamic": {
+        "saved_original_requested_capability_violations": 0,
+        "replay_recorded_exceedances": 0,
+        "max_replayed_power_minus_cap_MW": 0.0,
+        "at_s": 0,
+        "requested_power_MW": 60.968999999999994,
+        "physical_cap_MW": 60.968999999999994,
+        "replay_stop": "no_trip_within_horizon",
+        "max_abs_replay_power_difference_MW": 0.0
+      }
+    },
+    "enumeration": {
+      "rate_0.007": {
+        "candidate_count": 16,
+        "feasible_count": 0,
+        "failures": [
+          "初次求解失败：no feasible enumerated stop"
+        ],
+        "trials": [
+          {
+            "local_stop_s": 61,
+            "status": "failed",
+            "reason": "DC-OPF LP failed (2): The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+          },
+          {
+            "local_stop_s": 181,
+            "status": "failed",
+            "reason": "DC-OPF LP failed (2): The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+          },
+          {
+            "local_stop_s": 301,
+            "status": "failed",
+            "reason": "DC-OPF LP failed (2): The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+          },
+          {
+            "local_stop_s": 421,
+            "status": "failed",
+            "reason": "DC-OPF LP failed (2): The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+          },
+          {
+            "local_stop_s": 541,
+            "status": "failed",
+            "reason": "DC-OPF LP failed (2): The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+          },
+          {
+            "local_stop_s": 661,
+            "status": "failed",
+            "reason": "DC-OPF LP failed (2): The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+          },
+          {
+            "local_stop_s": 781,
+            "status": "failed",
+            "reason": "DC-OPF LP failed (2): The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+          },
+          {
+            "local_stop_s": 901,
+            "status": "failed",
+            "reason": "DC-OPF LP failed (2): The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+          },
+          {
+            "local_stop_s": 1021,
+            "status": "failed",
+            "reason": "DC-OPF LP failed (2): The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+          },
+          {
+            "local_stop_s": 1141,
+            "status": "failed",
+            "reason": "DC-OPF LP failed (2): The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+          },
+          {
+            "local_stop_s": 1261,
+            "status": "failed",
+            "reason": "DC-OPF LP failed (2): The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+          },
+          {
+            "local_stop_s": 1381,
+            "status": "failed",
+            "reason": "DC-OPF LP failed (2): The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+          },
+          {
+            "local_stop_s": 1501,
+            "status": "failed",
+            "reason": "DC-OPF LP failed (2): The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+          },
+          {
+            "local_stop_s": 1621,
+            "status": "failed",
+            "reason": "DC-OPF LP failed (2): The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+          },
+          {
+            "local_stop_s": 1741,
+            "status": "failed",
+            "reason": "DC-OPF LP failed (2): The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+          },
+          {
+            "local_stop_s": 1828,
+            "status": "failed",
+            "reason": "DC-OPF LP failed (2): The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+          }
+        ]
+      },
+      "rate_0.05": {
+        "candidate_spacing_s": 120,
+        "transition_s": 60,
+        "normal_ramp_pmax_per_min": 0.05,
+        "pmin_fraction": 0.4,
+        "candidate_count": 16,
+        "feasible_count": 12,
+        "trials": [
+          {
+            "local_stop_s": 61,
+            "status": "failed",
+            "reason": "DC-OPF LP failed (2): The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+          },
+          {
+            "local_stop_s": 181,
+            "status": "failed",
+            "reason": "DC-OPF LP failed (2): The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+          },
+          {
+            "local_stop_s": 301,
+            "status": "failed",
+            "reason": "DC-OPF LP failed (2): The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+          },
+          {
+            "local_stop_s": 421,
+            "status": "failed",
+            "reason": "DC-OPF LP failed (2): The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+          },
+          {
+            "local_stop_s": 541,
+            "local_start_s": 481,
+            "objective": 93.67229172089885,
+            "ens": 12.280866666666649,
+            "status": "feasible"
+          },
+          {
+            "local_stop_s": 661,
+            "local_start_s": 601,
+            "objective": 92.49160642275079,
+            "ens": 10.434987499999982,
+            "status": "feasible"
+          },
+          {
+            "local_stop_s": 781,
+            "local_start_s": 721,
+            "objective": 91.45383380113357,
+            "ens": 8.81253749999999,
+            "status": "feasible"
+          },
+          {
+            "local_stop_s": 901,
+            "local_start_s": 841,
+            "objective": 90.53670593883415,
+            "ens": 7.3946805555555475,
+            "status": "feasible"
+          },
+          {
+            "local_stop_s": 1021,
+            "local_start_s": 961,
+            "objective": 89.72454456671775,
+            "ens": 6.152986111111102,
+            "status": "feasible"
+          },
+          {
+            "local_stop_s": 1141,
+            "local_start_s": 1081,
+            "objective": 89.02404144267997,
+            "ens": 5.093562500000016,
+            "status": "feasible"
+          },
+          {
+            "local_stop_s": 1261,
+            "local_start_s": 1201,
+            "objective": 88.70078949456094,
+            "ens": 4.729583333333388,
+            "status": "feasible"
+          },
+          {
+            "local_stop_s": 1381,
+            "local_start_s": 1321,
+            "objective": 88.60038481063035,
+            "ens": 4.70739999999989,
+            "status": "feasible"
+          },
+          {
+            "local_stop_s": 1501,
+            "local_start_s": 1441,
+            "objective": 88.55366334289295,
+            "ens": 4.707400000000061,
+            "status": "feasible"
+          },
+          {
+            "local_stop_s": 1621,
+            "local_start_s": 1561,
+            "objective": 88.52081052158205,
+            "ens": 4.7074000000000025,
+            "status": "feasible"
+          },
+          {
+            "local_stop_s": 1741,
+            "local_start_s": 1681,
+            "objective": 88.49119774615998,
+            "ens": 4.685449999999998,
+            "status": "feasible"
+          },
+          {
+            "local_stop_s": 1828,
+            "local_start_s": 1768,
+            "objective": 88.47151756431393,
+            "ens": 4.679152395833375,
+            "status": "feasible"
+          }
+        ],
+        "alarm_s": 13403,
+        "forecast_deadline_s": 15230,
+        "failures": [],
+        "ens_MWh": 4.679152395833359,
+        "peak_MW": 30.215000000000117,
+        "min_water_m3": 273.0006896575281,
+        "reason": "scheduled_shutdown",
+        "verification": {
+          "transition_start_s": 15170,
+          "transition_stop_s": 15230,
+          "max_transition_profile_error_MW": 3.552713678800501e-15,
+          "normal_online_below_pmin_samples": 0,
+          "normal_max_down_rate_MW_per_min": 1.295000000000357,
+          "transition_down_rate_MW_per_min": 32.0,
+          "max_capability_violations": 0
+        }
+      }
+    }
+  },
+  "Shelby": {
+    "capability_audit": {
+      "static": {
+        "saved_original_requested_capability_violations": 0,
+        "replay_recorded_exceedances": 0,
+        "max_replayed_power_minus_cap_MW": 0.0,
+        "at_s": 0,
+        "requested_power_MW": 319.0,
+        "physical_cap_MW": 319.0,
+        "replay_stop": "scheduled_shutdown",
+        "max_abs_replay_power_difference_MW": 0.0
+      },
+      "dynamic": {
+        "saved_original_requested_capability_violations": 0,
+        "replay_recorded_exceedances": 0,
+        "max_replayed_power_minus_cap_MW": 0.0,
+        "at_s": 0,
+        "requested_power_MW": 319.0,
+        "physical_cap_MW": 319.0,
+        "replay_stop": "scheduled_shutdown",
+        "max_abs_replay_power_difference_MW": 0.0
+      }
+    },
+    "enumeration": {
+      "rate_0.007": {
+        "candidate_count": 14,
+        "feasible_count": 0,
+        "failures": [
+          "初次求解失败：no feasible enumerated stop"
+        ],
+        "trials": [
+          {
+            "local_stop_s": 61,
+            "status": "failed",
+            "reason": "DC-OPF LP failed (2): The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+          },
+          {
+            "local_stop_s": 181,
+            "status": "failed",
+            "reason": "DC-OPF LP failed (2): The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+          },
+          {
+            "local_stop_s": 301,
+            "status": "failed",
+            "reason": "DC-OPF LP failed (2): The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+          },
+          {
+            "local_stop_s": 421,
+            "status": "failed",
+            "reason": "DC-OPF LP failed (2): The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+          },
+          {
+            "local_stop_s": 541,
+            "status": "failed",
+            "reason": "DC-OPF LP failed (2): The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+          },
+          {
+            "local_stop_s": 661,
+            "status": "failed",
+            "reason": "DC-OPF LP failed (2): The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+          },
+          {
+            "local_stop_s": 781,
+            "status": "failed",
+            "reason": "DC-OPF LP failed (2): The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+          },
+          {
+            "local_stop_s": 901,
+            "status": "failed",
+            "reason": "DC-OPF LP failed (2): The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+          },
+          {
+            "local_stop_s": 1021,
+            "status": "failed",
+            "reason": "DC-OPF LP failed (2): The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+          },
+          {
+            "local_stop_s": 1141,
+            "status": "failed",
+            "reason": "DC-OPF LP failed (2): The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+          },
+          {
+            "local_stop_s": 1261,
+            "status": "failed",
+            "reason": "DC-OPF LP failed (2): The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+          },
+          {
+            "local_stop_s": 1381,
+            "status": "failed",
+            "reason": "DC-OPF LP failed (2): The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+          },
+          {
+            "local_stop_s": 1501,
+            "status": "failed",
+            "reason": "DC-OPF LP failed (2): The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+          },
+          {
+            "local_stop_s": 1536,
+            "status": "failed",
+            "reason": "DC-OPF LP failed (2): The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+          }
+        ]
+      },
+      "rate_0.05": {
+        "candidate_spacing_s": 120,
+        "transition_s": 60,
+        "normal_ramp_pmax_per_min": 0.05,
+        "pmin_fraction": 0.4,
+        "candidate_count": 14,
+        "feasible_count": 8,
+        "trials": [
+          {
+            "local_stop_s": 61,
+            "status": "failed",
+            "reason": "DC-OPF LP failed (2): The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+          },
+          {
+            "local_stop_s": 181,
+            "status": "failed",
+            "reason": "DC-OPF LP failed (2): The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+          },
+          {
+            "local_stop_s": 301,
+            "status": "failed",
+            "reason": "DC-OPF LP failed (2): The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+          },
+          {
+            "local_stop_s": 421,
+            "status": "failed",
+            "reason": "DC-OPF LP failed (2): The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+          },
+          {
+            "local_stop_s": 541,
+            "status": "failed",
+            "reason": "DC-OPF LP failed (2): The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+          },
+          {
+            "local_stop_s": 661,
+            "status": "failed",
+            "reason": "DC-OPF LP failed (2): The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+          },
+          {
+            "local_stop_s": 781,
+            "local_start_s": 721,
+            "objective": 436.5745823318546,
+            "ens": 14.509852299055837,
+            "status": "feasible"
+          },
+          {
+            "local_stop_s": 901,
+            "local_start_s": 841,
+            "objective": 432.6540032011462,
+            "ens": 11.087936184833213,
+            "status": "feasible"
+          },
+          {
+            "local_stop_s": 1021,
+            "local_start_s": 961,
+            "objective": 431.1554519273223,
+            "ens": 10.956780468167015,
+            "status": "feasible"
+          },
+          {
+            "local_stop_s": 1141,
+            "local_start_s": 1081,
+            "objective": 430.5294826755465,
+            "ens": 10.93393304950016,
+            "status": "feasible"
+          },
+          {
+            "local_stop_s": 1261,
+            "local_start_s": 1201,
+            "objective": 430.108268333407,
+            "ens": 10.916321478500132,
+            "status": "feasible"
+          },
+          {
+            "local_stop_s": 1381,
+            "local_start_s": 1321,
+            "objective": 429.71934910143176,
+            "ens": 10.889904122000008,
+            "status": "feasible"
+          },
+          {
+            "local_stop_s": 1501,
+            "local_start_s": 1441,
+            "objective": 429.3497634901056,
+            "ens": 10.889904122000248,
+            "status": "feasible"
+          },
+          {
+            "local_stop_s": 1536,
+            "local_start_s": 1476,
+            "objective": 429.24968510499014,
+            "ens": 10.822922603591778,
+            "status": "feasible"
+          }
+        ],
+        "alarm_s": 11261,
+        "forecast_deadline_s": 12796,
+        "failures": [],
+        "ens_MWh": 10.82293230056344,
+        "peak_MW": 124.25104949999968,
+        "min_water_m3": 1167.8079578247175,
+        "reason": "scheduled_shutdown",
+        "verification": {
+          "transition_start_s": 12736,
+          "transition_stop_s": 12796,
+          "max_transition_profile_error_MW": 2.842170943040401e-14,
+          "normal_online_below_pmin_samples": 0,
+          "normal_max_down_rate_MW_per_min": 10.80945985000028,
+          "transition_down_rate_MW_per_min": 137.94594400000003,
+          "max_capability_violations": 0
+        }
+      }
+    }
+  }
+}

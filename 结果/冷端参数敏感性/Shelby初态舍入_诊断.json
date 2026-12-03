@@ -1,0 +1,40 @@
+{
+  "qualification": "Diagnostic only: nonzero constant shedding differs from the original PA pre-trip convention; do not substitute into formal PA results.",
+  "gap_MW": 3.099999958067201e-06,
+  "energy_MWh_if_counted_all_window": 1.5499999790336005e-05,
+  "zero_shedding_witness": {
+    "samples_checked": 18000,
+    "breakpoints": 2,
+    "breakpoint_solver_failures": [
+      {
+        "t": 0,
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+      },
+      {
+        "t": 17999,
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+      }
+    ],
+    "max_input_interpolation_error_MW": 0.0,
+    "max_endpoint_equality_residual": 0.0,
+    "max_endpoint_line_violation_MW": 0.0,
+    "max_endpoint_shed_bound_violation_MW": 0.0,
+    "max_all_seconds_dc_equality_residual": null,
+    "max_all_seconds_variable_bound_violation": null,
+    "max_angle_rad": null
+  },
+  "rounding_balanced_witness": {
+    "samples_checked": 18000,
+    "breakpoints": 2,
+    "breakpoint_solver_failures": [],
+    "max_input_interpolation_error_MW": 0.0,
+    "max_endpoint_equality_residual": 2.2026824808563106e-13,
+    "max_endpoint_line_violation_MW": 0.0,
+    "max_endpoint_shed_bound_violation_MW": 0.0,
+    "max_all_seconds_dc_equality_residual": 2.2026824808563106e-13,
+    "max_all_seconds_variable_bound_violation": 0.0,
+    "max_angle_rad": 0.4898262111563049
+  }
+}

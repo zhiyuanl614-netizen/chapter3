@@ -1,0 +1,96 @@
+{
+  "IEEE30": {
+    "reference": {
+      "P_rated_MW": 80.0,
+      "q_design_m3s": 2.5232,
+      "Qcond_design_MWth": 120.08421052631581,
+      "design_range_K": 11.419912889516318,
+      "design_NTU": 1.1176440182699214,
+      "UA_design_MW_per_K": 15.246539610499328,
+      "W_design_MW_per_K": 10.515335072000001,
+      "G_design_MW_per_K": 8.048586571218832,
+      "Cc_MJ_per_K": 724.372791409695
+    },
+    "passive": {
+      "event_s": 15376,
+      "mechanism": "backpressure_protection",
+      "max_step_cond_energy_residual_MJ": 5.090303178967304e-12,
+      "min_volume_m3": 255.50701045733612,
+      "capability_violation_steps": 0,
+      "max_power_shortfall_MW": 0.0
+    },
+    "static": {
+      "event_s": 15230,
+      "mechanism": "scheduled_shutdown",
+      "max_step_cond_energy_residual_MJ": 5.090303178967304e-12,
+      "min_volume_m3": 278.2471199359886,
+      "capability_violation_steps": 0,
+      "max_power_shortfall_MW": 0.0
+    },
+    "dynamic": {
+      "event_s": null,
+      "mechanism": "no_trip_within_horizon",
+      "max_step_cond_energy_residual_MJ": 5.090303178967304e-12,
+      "min_volume_m3": 262.94394042330833,
+      "capability_violation_steps": 0,
+      "max_power_shortfall_MW": 0.0
+    },
+    "zero_flow_test": {
+      "W": 0.0,
+      "G": 0.0,
+      "Tsat_old_C": 40.0,
+      "Tsat_new_C": 40.13805046405096,
+      "heat_input_MW": 100.0,
+      "removed_MW": 0.0,
+      "residual_MJ": -3.552713678800501e-13,
+      "expected_Tsat_C": 40.13805046405096
+    }
+  },
+  "Shelby": {
+    "reference": {
+      "P_rated_MW": 344.86486,
+      "q_design_m3s": 10.8770376844,
+      "Qcond_design_MWth": 517.6603056421054,
+      "design_range_K": 11.41991288951632,
+      "design_NTU": 1.1176440182699214,
+      "UA_design_MW_per_K": 65.72494685324132,
+      "W_design_MW_per_K": 45.32961946822962,
+      "G_design_MW_per_K": 34.69593351351578,
+      "Cc_MJ_per_K": 3122.6340162164206
+    },
+    "passive": {
+      "event_s": 12900,
+      "mechanism": "backpressure_protection",
+      "max_step_cond_energy_residual_MJ": 2.2209956096475025e-11,
+      "min_volume_m3": 1100.9936919063541,
+      "capability_violation_steps": 0,
+      "max_power_shortfall_MW": 0.0
+    },
+    "static": {
+      "event_s": 12796,
+      "mechanism": "scheduled_shutdown",
+      "max_step_cond_energy_residual_MJ": 2.2209956096475025e-11,
+      "min_volume_m3": 1218.115940197516,
+      "capability_violation_steps": 0,
+      "max_power_shortfall_MW": 0.0
+    },
+    "dynamic": {
+      "event_s": 14363,
+      "mechanism": "scheduled_shutdown",
+      "max_step_cond_energy_residual_MJ": 2.2209956096475025e-11,
+      "min_volume_m3": 1103.6459834873642,
+      "capability_violation_steps": 0,
+      "max_power_shortfall_MW": 0.0
+    },
+    "zero_flow_test": {
+      "W": 0.0,
+      "G": 0.0,
+      "Tsat_old_C": 40.0,
+      "Tsat_new_C": 40.03202424603097,
+      "heat_input_MW": 100.0,
+      "removed_MW": 0.0,
+      "residual_MJ": -4.931166586175095e-12,
+      "expected_Tsat_C": 40.03202424603097
+    }
+  }
+}

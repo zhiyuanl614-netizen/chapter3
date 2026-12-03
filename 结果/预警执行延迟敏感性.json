@@ -1,0 +1,2134 @@
+{
+  "assumptions": "One initial warning-to-start delay; hold full initial generation until start; use actual physical state and re-optimize; subsequent DP replans assumed instantaneous; no alpha change; no post-boundary initiation; 1 s physical replay, 60 s LP knots and capped DP interval. Failures are not excluded.",
+  "cases": {
+    "IEEE30": {
+      "alarm_s": 13403,
+      "initial_AET_s": 1827.6632128331805,
+      "vmin_m3": 256.0,
+      "passive": {
+        "ens_mwh": 18.886359583333295,
+        "peak_unserved_mw": 60.96899999999998,
+        "trip_s": 15376,
+        "max_nodal_residual_mw": 2.3714363805993344e-13,
+        "max_dc_equation_residual_mw": 1.5720758028692217e-13,
+        "max_line_limit_violation_mw": 0.0
+      },
+      "zero_delay_validation": "ENS within 1e-6 MWh and event time equal to selected run for both policies",
+      "results": [
+        {
+          "fraction_initial_AET": 0,
+          "delay_s": 0,
+          "start_s": 13403,
+          "hold_first_boundary_sample_s": 15231,
+          "hold_trip_s": 15376,
+          "water_above_boundary_at_start_m3": 76.79855654043399,
+          "AET_at_start_s": 1827.6632128331805,
+          "initial_deadline_s": 15230,
+          "update_interval_s": 60,
+          "status": "solved",
+          "static": {
+            "ens": 1.1043276736111103,
+            "peak": 13.590666666666579,
+            "gen_energy": [
+              139.48538481481356,
+              246.17954078707714,
+              120.75018924767815,
+              148.60002567129592,
+              103.524498472187,
+              186.356033333357
+            ],
+            "generation_cost_index": 758.0386821168568,
+            "generation_cost": 341.11740695258555,
+            "load_shed_cost": 1.1043276736111103,
+            "objective_cost": 342.2217346261967,
+            "trip": 15230,
+            "reason": "scheduled_shutdown",
+            "min_water": 278.2471199359886,
+            "low_pmin": 673,
+            "cap": 0,
+            "early": false,
+            "energy": 246.17954078703698,
+            "independent_dc_witness": {
+              "samples_checked": 18000,
+              "breakpoints": 14,
+              "breakpoint_solver_failures": [],
+              "max_input_interpolation_error_MW": 2.0605739337042905e-13,
+              "max_endpoint_equality_residual": 2.1316282072803006e-13,
+              "max_endpoint_line_violation_MW": 0.0,
+              "max_endpoint_shed_bound_violation_MW": 0.0,
+              "max_all_seconds_dc_equality_residual": 2.1316282072803006e-13,
+              "max_all_seconds_variable_bound_violation": 0.0,
+              "max_angle_rad": 0.07609143502108665
+            }
+          },
+          "dynamic": {
+            "ens": 3.8100880475313815e-14,
+            "peak": 2.2737367544323206e-13,
+            "gen_energy": [
+              143.45933798331194,
+              250.53436466997215,
+              120.0796204615021,
+              147.82794025464676,
+              99.10373663059617,
+              184.99499999998
+            ],
+            "generation_cost_index": 757.8654447937969,
+            "generation_cost": 341.0394501572086,
+            "load_shed_cost": 3.8100880475313815e-14,
+            "objective_cost": 341.03945015720865,
+            "trip": null,
+            "reason": "no_trip_within_horizon",
+            "min_water": 262.94394042330833,
+            "low_pmin": 2321,
+            "cap": 0,
+            "early": false,
+            "energy": 250.53436466993227,
+            "independent_dc_witness": {
+              "samples_checked": 18000,
+              "breakpoints": 67,
+              "breakpoint_solver_failures": [],
+              "max_input_interpolation_error_MW": 3.0375701953744283e-13,
+              "max_endpoint_equality_residual": 2.3359092438113294e-13,
+              "max_endpoint_line_violation_MW": 0.0,
+              "max_endpoint_shed_bound_violation_MW": 0.0,
+              "max_all_seconds_dc_equality_residual": 2.913225216616411e-13,
+              "max_all_seconds_variable_bound_violation": 0.0,
+              "max_angle_rad": 0.06997566010202487
+            }
+          },
+          "updates": [
+            [
+              13463,
+              "replanned",
+              15240
+            ],
+            [
+              13523,
+              "replanned",
+              15262
+            ],
+            [
+              13583,
+              "replanned",
+              15290
+            ],
+            [
+              13643,
+              "replanned",
+              15321
+            ],
+            [
+              13703,
+              "replanned",
+              15354
+            ],
+            [
+              13763,
+              "replanned",
+              15388
+            ],
+            [
+              13823,
+              "replanned",
+              15423
+            ],
+            [
+              13883,
+              "replanned",
+              15459
+            ],
+            [
+              13943,
+              "replanned",
+              15495
+            ],
+            [
+              14003,
+              "replanned",
+              15532
+            ],
+            [
+              14063,
+              "replanned",
+              15570
+            ],
+            [
+              14123,
+              "replanned",
+              15609
+            ],
+            [
+              14183,
+              "replanned",
+              15647
+            ],
+            [
+              14243,
+              "replanned",
+              15685
+            ],
+            [
+              14303,
+              "replanned",
+              15723
+            ],
+            [
+              14363,
+              "replanned",
+              15760
+            ],
+            [
+              14423,
+              "replanned",
+              15798
+            ],
+            [
+              14483,
+              "replanned",
+              15836
+            ],
+            [
+              14543,
+              "replanned",
+              15875
+            ],
+            [
+              14603,
+              "replanned",
+              15914
+            ],
+            [
+              14663,
+              "replanned",
+              15955
+            ],
+            [
+              14723,
+              "replanned",
+              15997
+            ],
+            [
+              14783,
+              "replanned",
+              16040
+            ],
+            [
+              14843,
+              "replanned",
+              16084
+            ],
+            [
+              14903,
+              "replanned",
+              16130
+            ],
+            [
+              14963,
+              "replanned",
+              16178
+            ],
+            [
+              15023,
+              "replanned",
+              16228
+            ],
+            [
+              15083,
+              "replanned",
+              16280
+            ],
+            [
+              15143,
+              "replanned",
+              16336
+            ],
+            [
+              15203,
+              "replanned",
+              16394
+            ],
+            [
+              15263,
+              "replanned",
+              16457
+            ],
+            [
+              15323,
+              "replanned",
+              16524
+            ],
+            [
+              15383,
+              "replanned",
+              16597
+            ],
+            [
+              15443,
+              "replanned",
+              16677
+            ],
+            [
+              15503,
+              "replanned",
+              16766
+            ],
+            [
+              15563,
+              "replanned",
+              16853
+            ],
+            [
+              15623,
+              "replanned",
+              16928
+            ],
+            [
+              15683,
+              "replanned",
+              16995
+            ],
+            [
+              15743,
+              "replanned",
+              17061
+            ],
+            [
+              15803,
+              "replanned",
+              17127
+            ],
+            [
+              15863,
+              "replanned",
+              17194
+            ],
+            [
+              15923,
+              "replanned",
+              17265
+            ],
+            [
+              15983,
+              "replanned",
+              17339
+            ],
+            [
+              16043,
+              "replanned",
+              17419
+            ],
+            [
+              16103,
+              "replanned",
+              17505
+            ],
+            [
+              16163,
+              "replanned",
+              17598
+            ],
+            [
+              16223,
+              "replanned",
+              17701
+            ],
+            [
+              16283,
+              "replanned",
+              17816
+            ],
+            [
+              16343,
+              "replanned",
+              17946
+            ],
+            [
+              16403,
+              "replanned",
+              18000
+            ],
+            [
+              16463,
+              "replanned",
+              18000
+            ],
+            [
+              16523,
+              "replanned",
+              18000
+            ],
+            [
+              16583,
+              "replanned",
+              18000
+            ],
+            [
+              16643,
+              "replanned",
+              18000
+            ],
+            [
+              16703,
+              "replanned",
+              18000
+            ],
+            [
+              16763,
+              "replanned",
+              18000
+            ],
+            [
+              16823,
+              "replanned",
+              18000
+            ],
+            [
+              16883,
+              "replanned",
+              18000
+            ],
+            [
+              16943,
+              "replanned",
+              18000
+            ]
+          ]
+        },
+        {
+          "fraction_initial_AET": 0.25,
+          "delay_s": 457,
+          "start_s": 13860,
+          "hold_first_boundary_sample_s": 15231,
+          "hold_trip_s": 15376,
+          "water_above_boundary_at_start_m3": 57.595385700734596,
+          "AET_at_start_s": 1370.6642597995374,
+          "initial_deadline_s": 15230,
+          "update_interval_s": 60,
+          "status": "solved",
+          "static": {
+            "ens": 3.2976637731481286,
+            "peak": 23.90541666666661,
+            "gen_energy": [
+              136.2418777777733,
+              251.0135819097674,
+              118.96911765047257,
+              146.53994236110455,
+              102.42397499998887,
+              187.51384152780213
+            ],
+            "generation_cost_index": 757.2725728379038,
+            "generation_cost": 340.77265777705674,
+            "load_shed_cost": 3.2976637731481286,
+            "objective_cost": 344.0703215502049,
+            "trip": 15230,
+            "reason": "scheduled_shutdown",
+            "min_water": 268.15024620534484,
+            "low_pmin": 272,
+            "cap": 0,
+            "early": false,
+            "energy": 251.01358190972223,
+            "independent_dc_witness": {
+              "samples_checked": 18000,
+              "breakpoints": 15,
+              "breakpoint_solver_failures": [],
+              "max_input_interpolation_error_MW": 1.7053025658242404e-13,
+              "max_endpoint_equality_residual": 1.3500311979441904e-13,
+              "max_endpoint_line_violation_MW": 0.0,
+              "max_endpoint_shed_bound_violation_MW": 0.0,
+              "max_all_seconds_dc_equality_residual": 1.7763568394002505e-13,
+              "max_all_seconds_variable_bound_violation": 0.0,
+              "max_angle_rad": 0.0917213452298552
+            }
+          },
+          "dynamic": {
+            "ens": 0.515673264782724,
+            "peak": 8.811672684048432,
+            "gen_energy": [
+              136.72726030197336,
+              254.74892494424606,
+              119.2110625000208,
+              146.93766875000324,
+              102.5430247869075,
+              185.3163854521165
+            ],
+            "generation_cost_index": 758.9458536957538,
+            "generation_cost": 341.52563416308925,
+            "load_shed_cost": 0.515673264782724,
+            "objective_cost": 342.04130742787197,
+            "trip": 15920,
+            "reason": "scheduled_shutdown",
+            "min_water": 256.01223607150814,
+            "low_pmin": 906,
+            "cap": 0,
+            "early": false,
+            "energy": 254.74892494420092,
+            "independent_dc_witness": {
+              "samples_checked": 18000,
+              "breakpoints": 50,
+              "breakpoint_solver_failures": [],
+              "max_input_interpolation_error_MW": 1.3500311979441904e-13,
+              "max_endpoint_equality_residual": 2.851052727237402e-13,
+              "max_endpoint_line_violation_MW": 0.0,
+              "max_endpoint_shed_bound_violation_MW": 0.0,
+              "max_all_seconds_dc_equality_residual": 2.851052727237402e-13,
+              "max_all_seconds_variable_bound_violation": 0.0,
+              "max_angle_rad": 0.06997566010202487
+            }
+          },
+          "updates": [
+            [
+              13920,
+              "replanned",
+              15237
+            ],
+            [
+              13980,
+              "replanned",
+              15253
+            ],
+            [
+              14040,
+              "replanned",
+              15274
+            ],
+            [
+              14100,
+              "replanned",
+              15296
+            ],
+            [
+              14160,
+              "replanned",
+              15319
+            ],
+            [
+              14220,
+              "replanned",
+              15343
+            ],
+            [
+              14280,
+              "replanned",
+              15367
+            ],
+            [
+              14340,
+              "replanned",
+              15391
+            ],
+            [
+              14400,
+              "replanned",
+              15415
+            ],
+            [
+              14460,
+              "replanned",
+              15439
+            ],
+            [
+              14520,
+              "replanned",
+              15463
+            ],
+            [
+              14580,
+              "replanned",
+              15487
+            ],
+            [
+              14640,
+              "replanned",
+              15511
+            ],
+            [
+              14700,
+              "replanned",
+              15535
+            ],
+            [
+              14760,
+              "replanned",
+              15558
+            ],
+            [
+              14820,
+              "replanned",
+              15582
+            ],
+            [
+              14880,
+              "replanned",
+              15605
+            ],
+            [
+              14940,
+              "replanned",
+              15628
+            ],
+            [
+              15000,
+              "replanned",
+              15651
+            ],
+            [
+              15060,
+              "replanned",
+              15673
+            ],
+            [
+              15120,
+              "replanned",
+              15696
+            ],
+            [
+              15180,
+              "replanned",
+              15718
+            ],
+            [
+              15240,
+              "replanned",
+              15739
+            ],
+            [
+              15300,
+              "replanned",
+              15761
+            ],
+            [
+              15360,
+              "replanned",
+              15783
+            ],
+            [
+              15420,
+              "replanned",
+              15804
+            ],
+            [
+              15480,
+              "replanned",
+              15825
+            ],
+            [
+              15540,
+              "replanned",
+              15844
+            ],
+            [
+              15600,
+              "replanned",
+              15862
+            ],
+            [
+              15660,
+              "replanned",
+              15878
+            ],
+            [
+              15720,
+              "replanned",
+              15893
+            ],
+            [
+              15780,
+              "replanned",
+              15906
+            ],
+            [
+              15840,
+              "replanned",
+              15915
+            ],
+            [
+              15900,
+              "replanned",
+              15920
+            ]
+          ]
+        },
+        {
+          "fraction_initial_AET": 0.5,
+          "delay_s": 914,
+          "start_s": 14317,
+          "hold_first_boundary_sample_s": 15231,
+          "hold_trip_s": 15376,
+          "water_above_boundary_at_start_m3": 38.39222768921837,
+          "AET_at_start_s": 913.6650364384234,
+          "initial_deadline_s": 15230,
+          "update_interval_s": 60,
+          "status": "solved",
+          "static": {
+            "ens": 6.889348900462929,
+            "peak": 35.54116666666661,
+            "gen_energy": [
+              133.131215185177,
+              254.7799559491246,
+              117.3440928240756,
+              144.82149603008216,
+              101.55089319441936,
+              187.48299791669052
+            ],
+            "generation_cost_index": 755.1086338881937,
+            "generation_cost": 339.7988852496872,
+            "load_shed_cost": 6.889348900462929,
+            "objective_cost": 346.68823415015015,
+            "trip": 15230,
+            "reason": "scheduled_shutdown",
+            "min_water": 261.0802673443345,
+            "low_pmin": 11,
+            "cap": 0,
+            "early": false,
+            "energy": 254.7799559490741,
+            "independent_dc_witness": {
+              "samples_checked": 18000,
+              "breakpoints": 14,
+              "breakpoint_solver_failures": [],
+              "max_input_interpolation_error_MW": 1.7053025658242404e-13,
+              "max_endpoint_equality_residual": 2.1405099914773018e-13,
+              "max_endpoint_line_violation_MW": 0.0,
+              "max_endpoint_shed_bound_violation_MW": 0.0,
+              "max_all_seconds_dc_equality_residual": 2.149391775674303e-13,
+              "max_all_seconds_variable_bound_violation": 0.0,
+              "max_angle_rad": 0.09841172202497869
+            }
+          },
+          "dynamic": {
+            "ens": 5.233657928240718,
+            "peak": 30.526833333333286,
+            "gen_energy": [
+              133.131215185177,
+              256.4871323977194,
+              117.3440928240756,
+              144.82149603008216,
+              101.55089319441936,
+              187.43151244031714
+            ],
+            "generation_cost_index": 756.424281725843,
+            "generation_cost": 340.3909267766294,
+            "load_shed_cost": 5.233657928240718,
+            "objective_cost": 345.62458470487013,
+            "trip": 15410,
+            "reason": "scheduled_shutdown",
+            "min_water": 256.02723368165675,
+            "low_pmin": 49,
+            "cap": 0,
+            "early": false,
+            "energy": 256.4871323976689,
+            "independent_dc_witness": {
+              "samples_checked": 18000,
+              "breakpoints": 32,
+              "breakpoint_solver_failures": [],
+              "max_input_interpolation_error_MW": 1.8474111129762605e-13,
+              "max_endpoint_equality_residual": 2.6290081223123707e-13,
+              "max_endpoint_line_violation_MW": 0.0,
+              "max_endpoint_shed_bound_violation_MW": 0.0,
+              "max_all_seconds_dc_equality_residual": 2.637889906509372e-13,
+              "max_all_seconds_variable_bound_violation": 0.0,
+              "max_angle_rad": 0.0970746186576752
+            }
+          },
+          "updates": [
+            [
+              14377,
+              "replanned",
+              15235
+            ],
+            [
+              14437,
+              "replanned",
+              15245
+            ],
+            [
+              14497,
+              "replanned",
+              15258
+            ],
+            [
+              14557,
+              "replanned",
+              15271
+            ],
+            [
+              14617,
+              "replanned",
+              15285
+            ],
+            [
+              14677,
+              "replanned",
+              15299
+            ],
+            [
+              14737,
+              "replanned",
+              15312
+            ],
+            [
+              14797,
+              "replanned",
+              15324
+            ],
+            [
+              14857,
+              "replanned",
+              15337
+            ],
+            [
+              14917,
+              "replanned",
+              15350
+            ],
+            [
+              14977,
+              "replanned",
+              15362
+            ],
+            [
+              15037,
+              "replanned",
+              15373
+            ],
+            [
+              15097,
+              "replanned",
+              15383
+            ],
+            [
+              15157,
+              "replanned",
+              15392
+            ],
+            [
+              15217,
+              "replanned",
+              15399
+            ],
+            [
+              15277,
+              "replanned",
+              15405
+            ],
+            [
+              15337,
+              "replanned",
+              15409
+            ],
+            [
+              15397,
+              "replanned",
+              15410
+            ]
+          ]
+        },
+        {
+          "fraction_initial_AET": 0.75,
+          "delay_s": 1371,
+          "start_s": 14774,
+          "hold_first_boundary_sample_s": 15231,
+          "hold_trip_s": 15376,
+          "water_above_boundary_at_start_m3": 19.18908300080591,
+          "AET_at_start_s": 456.66551974516716,
+          "initial_deadline_s": 15230,
+          "update_interval_s": 60,
+          "status": "solved",
+          "static": {
+            "ens": 12.248269722222187,
+            "peak": 47.373249999999956,
+            "gen_energy": [
+              130.2491457060007,
+              256.8413908681112,
+              115.65499120370356,
+              143.02599032407036,
+              100.56409055553657,
+              187.4161216203929
+            ],
+            "generation_cost_index": 751.48147018991,
+            "generation_cost": 338.1666615854595,
+            "load_shed_cost": 12.248269722222187,
+            "objective_cost": 350.4149313076817,
+            "trip": 15230,
+            "reason": "scheduled_shutdown",
+            "min_water": 257.24166253770494,
+            "low_pmin": 23,
+            "cap": 0,
+            "early": false,
+            "energy": 256.84139086805556,
+            "independent_dc_witness": {
+              "samples_checked": 18000,
+              "breakpoints": 14,
+              "breakpoint_solver_failures": [],
+              "max_input_interpolation_error_MW": 9.281464485866309e-14,
+              "max_endpoint_equality_residual": 1.8385293287792592e-13,
+              "max_endpoint_line_violation_MW": 0.0,
+              "max_endpoint_shed_bound_violation_MW": 0.0,
+              "max_all_seconds_dc_equality_residual": 1.8385293287792592e-13,
+              "max_all_seconds_variable_bound_violation": 0.0,
+              "max_angle_rad": 0.10040675930271242
+            }
+          },
+          "dynamic": {
+            "ens": 11.639637743055527,
+            "peak": 46.39149999999998,
+            "gen_energy": [
+              130.2491457060007,
+              257.45002284727786,
+              115.65499120370356,
+              143.02599032407036,
+              100.56409055553657,
+              187.4161216203929
+            ],
+            "generation_cost_index": 751.9688720957782,
+            "generation_cost": 338.38599244310024,
+            "load_shed_cost": 11.639637743055527,
+            "objective_cost": 350.02563018615575,
+            "trip": 15263,
+            "reason": "scheduled_shutdown",
+            "min_water": 256.00646951678135,
+            "low_pmin": 6,
+            "cap": 0,
+            "early": false,
+            "energy": 257.4500228472222,
+            "independent_dc_witness": {
+              "samples_checked": 18000,
+              "breakpoints": 21,
+              "breakpoint_solver_failures": [],
+              "max_input_interpolation_error_MW": 1.3500311979441904e-13,
+              "max_endpoint_equality_residual": 1.8740564655672642e-13,
+              "max_endpoint_line_violation_MW": 0.0,
+              "max_endpoint_shed_bound_violation_MW": 0.0,
+              "max_all_seconds_dc_equality_residual": 1.8740564655672642e-13,
+              "max_all_seconds_variable_bound_violation": 0.0,
+              "max_angle_rad": 0.10040675930271242
+            }
+          },
+          "updates": [
+            [
+              14834,
+              "replanned",
+              15233
+            ],
+            [
+              14894,
+              "replanned",
+              15238
+            ],
+            [
+              14954,
+              "replanned",
+              15244
+            ],
+            [
+              15014,
+              "replanned",
+              15250
+            ],
+            [
+              15074,
+              "replanned",
+              15255
+            ],
+            [
+              15134,
+              "replanned",
+              15259
+            ],
+            [
+              15194,
+              "replanned",
+              15262
+            ],
+            [
+              15254,
+              "replanned",
+              15263
+            ]
+          ]
+        },
+        {
+          "fraction_initial_AET": 0.9,
+          "delay_s": 1645,
+          "start_s": 15048,
+          "hold_first_boundary_sample_s": 15231,
+          "hold_trip_s": 15376,
+          "water_above_boundary_at_start_m3": 7.6756067876428915,
+          "AET_at_start_s": 182.66565905377388,
+          "initial_deadline_s": 15230,
+          "update_interval_s": 60,
+          "status": "solved",
+          "static": {
+            "ens": 15.935667569444409,
+            "peak": 55.52474999999998,
+            "gen_energy": [
+              128.52158140044043,
+              257.78741135422547,
+              114.64226944444329,
+              141.91199638888452,
+              100.01336166665564,
+              187.18771217594482
+            ],
+            "generation_cost_index": 748.8913417460277,
+            "generation_cost": 337.0011037857125,
+            "load_shed_cost": 15.935667569444409,
+            "objective_cost": 352.9367713551569,
+            "trip": 15230,
+            "reason": "scheduled_shutdown",
+            "min_water": 256.14590286158375,
+            "low_pmin": 1,
+            "cap": 0,
+            "early": false,
+            "energy": 257.7874113541667,
+            "independent_dc_witness": {
+              "samples_checked": 18000,
+              "breakpoints": 13,
+              "breakpoint_solver_failures": [],
+              "max_input_interpolation_error_MW": 4.973799150320701e-14,
+              "max_endpoint_equality_residual": 1.3278267374516872e-13,
+              "max_endpoint_line_violation_MW": 0.0,
+              "max_endpoint_shed_bound_violation_MW": 0.0,
+              "max_all_seconds_dc_equality_residual": 1.3367085216486885e-13,
+              "max_all_seconds_variable_bound_violation": 0.0,
+              "max_angle_rad": 0.10040675930271242
+            }
+          },
+          "dynamic": {
+            "ens": 15.912507465277749,
+            "peak": 55.43549999999999,
+            "gen_energy": [
+              128.52158140044043,
+              257.8105714583921,
+              114.64226944444329,
+              141.91199638888452,
+              100.01336166665564,
+              187.18771217594482
+            ],
+            "generation_cost_index": 748.909888715785,
+            "generation_cost": 337.0094499221033,
+            "load_shed_cost": 15.912507465277749,
+            "objective_cost": 352.92195738738104,
+            "trip": 15233,
+            "reason": "scheduled_shutdown",
+            "min_water": 256.0259278389866,
+            "low_pmin": 2,
+            "cap": 0,
+            "early": false,
+            "energy": 257.81057145833336,
+            "independent_dc_witness": {
+              "samples_checked": 18000,
+              "breakpoints": 15,
+              "breakpoint_solver_failures": [],
+              "max_input_interpolation_error_MW": 1.0658141036401503e-13,
+              "max_endpoint_equality_residual": 1.5187850976872141e-13,
+              "max_endpoint_line_violation_MW": 0.0,
+              "max_endpoint_shed_bound_violation_MW": 0.0,
+              "max_all_seconds_dc_equality_residual": 1.5187850976872141e-13,
+              "max_all_seconds_variable_bound_violation": 0.0,
+              "max_angle_rad": 0.10040675930271242
+            }
+          },
+          "updates": [
+            [
+              15108,
+              "replanned",
+              15231
+            ],
+            [
+              15168,
+              "replanned",
+              15232
+            ],
+            [
+              15228,
+              "replanned",
+              15233
+            ]
+          ]
+        },
+        {
+          "fraction_initial_AET": 1.0,
+          "delay_s": 1828,
+          "start_s": 15231,
+          "hold_first_boundary_sample_s": 15231,
+          "hold_trip_s": 15376,
+          "status": "no_water_backed_start",
+          "explanation": "Boundary or protection reached before or at start; original PA network result shown, not an active dispatch.",
+          "water_above_boundary_at_start_m3": -0.014047860179289273,
+          "AET_at_start_s": null,
+          "static": null,
+          "dynamic": null
+        },
+        {
+          "fraction_initial_AET": 1.1,
+          "delay_s": 2010,
+          "start_s": 15413,
+          "hold_first_boundary_sample_s": 15231,
+          "hold_trip_s": 15376,
+          "status": "no_water_backed_start",
+          "explanation": "Boundary or protection reached before or at start; original PA network result shown, not an active dispatch.",
+          "water_above_boundary_at_start_m3": null,
+          "AET_at_start_s": null,
+          "static": null,
+          "dynamic": null
+        }
+      ]
+    },
+    "Shelby": {
+      "alarm_s": 11261,
+      "initial_AET_s": 1535.456189813434,
+      "vmin_m3": 1103.567552,
+      "passive": {
+        "ens_mwh": 62.26692661865316,
+        "peak_unserved_mw": 319.00000309999996,
+        "trip_s": 12900,
+        "max_nodal_residual_mw": 9.194423000735696e-12,
+        "max_dc_equation_residual_mw": 1.0516032489249483e-12,
+        "max_line_limit_violation_mw": 0.0
+      },
+      "zero_delay_validation": "ENS within 1e-6 MWh and event time equal to selected run for both policies",
+      "results": [
+        {
+          "fraction_initial_AET": 0,
+          "delay_s": 0,
+          "start_s": 11261,
+          "hold_first_boundary_sample_s": 12797,
+          "hold_trip_s": 12900,
+          "water_above_boundary_at_start_m3": 331.0404945346322,
+          "AET_at_start_s": 1535.456189813434,
+          "initial_deadline_s": 12796,
+          "update_interval_s": 60,
+          "status": "solved",
+          "static": {
+            "ens": 0.8114861513614386,
+            "peak": 25.790792650833964,
+            "gen_energy": [
+              595.1598695535366,
+              1072.8864082130406,
+              1406.5410189509657,
+              911.9178145247699,
+              1051.1889562086114,
+              1305.31560843496,
+              281.1788534620988,
+              545.0
+            ],
+            "generation_cost_index": 5586.7990350818445,
+            "generation_cost": 1117.359807016369,
+            "load_shed_cost": 0.8114861513614386,
+            "objective_cost": 1118.1712931677303,
+            "trip": 12796,
+            "reason": "scheduled_shutdown",
+            "min_water": 1218.115940197516,
+            "low_pmin": 559,
+            "cap": 0,
+            "early": false,
+            "energy": 1072.8864082130403,
+            "independent_dc_witness": {
+              "samples_checked": 18000,
+              "breakpoints": 13,
+              "breakpoint_solver_failures": [],
+              "max_input_interpolation_error_MW": 1.3358203432289883e-12,
+              "max_endpoint_equality_residual": 4.206412995699793e-12,
+              "max_endpoint_line_violation_MW": 0.0,
+              "max_endpoint_shed_bound_violation_MW": 0.0,
+              "max_all_seconds_dc_equality_residual": 4.206412995699793e-12,
+              "max_all_seconds_variable_bound_violation": 0.0,
+              "max_angle_rad": 0.9291724336023774
+            }
+          },
+          "dynamic": {
+            "ens": 0.10359237162226577,
+            "peak": 4.143306985999743,
+            "gen_energy": [
+              643.3660954170477,
+              1112.084657822453,
+              1393.8321922567225,
+              954.9322859567004,
+              1035.6302910353625,
+              1230.050900639699,
+              255.0,
+              545.0
+            ],
+            "generation_cost_index": 5571.454902585246,
+            "generation_cost": 1114.290980517049,
+            "load_shed_cost": 0.10359237162226577,
+            "objective_cost": 1114.3945728886713,
+            "trip": 14363,
+            "reason": "scheduled_shutdown",
+            "min_water": 1103.6459834873642,
+            "low_pmin": 1755,
+            "cap": 0,
+            "early": false,
+            "energy": 1112.0846578224518,
+            "independent_dc_witness": {
+              "samples_checked": 18000,
+              "breakpoints": 107,
+              "breakpoint_solver_failures": [],
+              "max_input_interpolation_error_MW": 1.5347723092418164e-12,
+              "max_endpoint_equality_residual": 2.2168933355715126e-12,
+              "max_endpoint_line_violation_MW": 0.0,
+              "max_endpoint_shed_bound_violation_MW": 0.0,
+              "max_all_seconds_dc_equality_residual": 2.2168933355715126e-12,
+              "max_all_seconds_variable_bound_violation": 0.0,
+              "max_angle_rad": 1.0877061922874471
+            }
+          },
+          "updates": [
+            [
+              11321,
+              "replanned",
+              12808
+            ],
+            [
+              11381,
+              "replanned",
+              12836
+            ],
+            [
+              11441,
+              "replanned",
+              12871
+            ],
+            [
+              11501,
+              "replanned",
+              12910
+            ],
+            [
+              11561,
+              "replanned",
+              12951
+            ],
+            [
+              11621,
+              "replanned",
+              12991
+            ],
+            [
+              11681,
+              "replanned",
+              13031
+            ],
+            [
+              11741,
+              "replanned",
+              13069
+            ],
+            [
+              11801,
+              "replanned",
+              13103
+            ],
+            [
+              11861,
+              "replanned",
+              13136
+            ],
+            [
+              11921,
+              "replanned",
+              13168
+            ],
+            [
+              11981,
+              "replanned",
+              13201
+            ],
+            [
+              12041,
+              "replanned",
+              13233
+            ],
+            [
+              12101,
+              "replanned",
+              13266
+            ],
+            [
+              12161,
+              "replanned",
+              13298
+            ],
+            [
+              12221,
+              "replanned",
+              13332
+            ],
+            [
+              12281,
+              "replanned",
+              13365
+            ],
+            [
+              12341,
+              "replanned",
+              13399
+            ],
+            [
+              12401,
+              "replanned",
+              13433
+            ],
+            [
+              12461,
+              "replanned",
+              13468
+            ],
+            [
+              12521,
+              "replanned",
+              13504
+            ],
+            [
+              12581,
+              "replanned",
+              13538
+            ],
+            [
+              12641,
+              "replanned",
+              13571
+            ],
+            [
+              12701,
+              "replanned",
+              13604
+            ],
+            [
+              12761,
+              "replanned",
+              13635
+            ],
+            [
+              12821,
+              "replanned",
+              13664
+            ],
+            [
+              12881,
+              "replanned",
+              13693
+            ],
+            [
+              12941,
+              "replanned",
+              13722
+            ],
+            [
+              13001,
+              "replanned",
+              13752
+            ],
+            [
+              13061,
+              "replanned",
+              13781
+            ],
+            [
+              13121,
+              "replanned",
+              13811
+            ],
+            [
+              13181,
+              "replanned",
+              13841
+            ],
+            [
+              13241,
+              "replanned",
+              13871
+            ],
+            [
+              13301,
+              "replanned",
+              13902
+            ],
+            [
+              13361,
+              "replanned",
+              13933
+            ],
+            [
+              13421,
+              "replanned",
+              13965
+            ],
+            [
+              13481,
+              "replanned",
+              13997
+            ],
+            [
+              13541,
+              "replanned",
+              14029
+            ],
+            [
+              13601,
+              "replanned",
+              14063
+            ],
+            [
+              13661,
+              "replanned",
+              14097
+            ],
+            [
+              13721,
+              "replanned",
+              14129
+            ],
+            [
+              13781,
+              "replanned",
+              14157
+            ],
+            [
+              13841,
+              "replanned",
+              14184
+            ],
+            [
+              13901,
+              "replanned",
+              14209
+            ],
+            [
+              13961,
+              "replanned",
+              14236
+            ],
+            [
+              14021,
+              "replanned",
+              14261
+            ],
+            [
+              14081,
+              "replanned",
+              14285
+            ],
+            [
+              14141,
+              "replanned",
+              14307
+            ],
+            [
+              14201,
+              "replanned",
+              14328
+            ],
+            [
+              14261,
+              "replanned",
+              14347
+            ],
+            [
+              14321,
+              "replanned",
+              14363
+            ]
+          ]
+        },
+        {
+          "fraction_initial_AET": 0.25,
+          "delay_s": 384,
+          "start_s": 11645,
+          "hold_first_boundary_sample_s": 12797,
+          "hold_trip_s": 12900,
+          "water_above_boundary_at_start_m3": 248.25109200196584,
+          "AET_at_start_s": 1151.4572383060001,
+          "initial_deadline_s": 12796,
+          "update_interval_s": 60,
+          "status": "solved",
+          "static": {
+            "ens": 3.5686263747093325,
+            "peak": 69.74837913166493,
+            "gen_energy": [
+              582.3176695344456,
+              1095.1794011813959,
+              1392.9983970121662,
+              896.4689732014805,
+              1036.2678271149323,
+              1288.9787247534448,
+              298.96186717966526,
+              575.2585291477765
+            ],
+            "generation_cost_index": 5593.4368046498275,
+            "generation_cost": 1118.6873609299655,
+            "load_shed_cost": 3.5686263747093325,
+            "objective_cost": 1122.2559873046748,
+            "trip": 12796,
+            "reason": "scheduled_shutdown",
+            "min_water": 1171.9184896443248,
+            "low_pmin": 298,
+            "cap": 0,
+            "early": false,
+            "energy": 1095.1794011813956,
+            "independent_dc_witness": {
+              "samples_checked": 18000,
+              "breakpoints": 15,
+              "breakpoint_solver_failures": [],
+              "max_input_interpolation_error_MW": 1.7408297026122455e-12,
+              "max_endpoint_equality_residual": 3.069544618483633e-12,
+              "max_endpoint_line_violation_MW": 0.0,
+              "max_endpoint_shed_bound_violation_MW": 0.0,
+              "max_all_seconds_dc_equality_residual": 3.069544618483633e-12,
+              "max_all_seconds_variable_bound_violation": 0.0,
+              "max_angle_rad": 0.9177903604328004
+            }
+          },
+          "dynamic": {
+            "ens": 0.11785408503046363,
+            "peak": 4.713762295667038,
+            "gen_energy": [
+              612.1229586658294,
+              1115.1379523371086,
+              1396.924333013162,
+              925.0439691543153,
+              1034.9006961619239,
+              1265.3356344224328,
+              275.4166176606308,
+              545.0
+            ],
+            "generation_cost_index": 5579.834076507354,
+            "generation_cost": 1115.966815301471,
+            "load_shed_cost": 0.11785408503046363,
+            "objective_cost": 1116.0846693865014,
+            "trip": 14008,
+            "reason": "scheduled_shutdown",
+            "min_water": 1103.5909440706264,
+            "low_pmin": 1426,
+            "cap": 0,
+            "early": false,
+            "energy": 1115.1379523371095,
+            "independent_dc_witness": {
+              "samples_checked": 18000,
+              "breakpoints": 72,
+              "breakpoint_solver_failures": [],
+              "max_input_interpolation_error_MW": 1.1368683772161603e-12,
+              "max_endpoint_equality_residual": 2.2737367544323206e-12,
+              "max_endpoint_line_violation_MW": 0.0,
+              "max_endpoint_shed_bound_violation_MW": 0.0,
+              "max_all_seconds_dc_equality_residual": 2.2737367544323206e-12,
+              "max_all_seconds_variable_bound_violation": 0.0,
+              "max_angle_rad": 1.0091336576286327
+            }
+          },
+          "updates": [
+            [
+              11705,
+              "replanned",
+              12806
+            ],
+            [
+              11765,
+              "replanned",
+              12829
+            ],
+            [
+              11825,
+              "replanned",
+              12857
+            ],
+            [
+              11885,
+              "replanned",
+              12888
+            ],
+            [
+              11945,
+              "replanned",
+              12921
+            ],
+            [
+              12005,
+              "replanned",
+              12954
+            ],
+            [
+              12065,
+              "replanned",
+              12989
+            ],
+            [
+              12125,
+              "replanned",
+              13024
+            ],
+            [
+              12185,
+              "replanned",
+              13060
+            ],
+            [
+              12245,
+              "replanned",
+              13096
+            ],
+            [
+              12305,
+              "replanned",
+              13133
+            ],
+            [
+              12365,
+              "replanned",
+              13169
+            ],
+            [
+              12425,
+              "replanned",
+              13205
+            ],
+            [
+              12485,
+              "replanned",
+              13243
+            ],
+            [
+              12545,
+              "replanned",
+              13281
+            ],
+            [
+              12605,
+              "replanned",
+              13321
+            ],
+            [
+              12665,
+              "replanned",
+              13362
+            ],
+            [
+              12725,
+              "replanned",
+              13400
+            ],
+            [
+              12785,
+              "replanned",
+              13435
+            ],
+            [
+              12845,
+              "replanned",
+              13469
+            ],
+            [
+              12905,
+              "replanned",
+              13502
+            ],
+            [
+              12965,
+              "replanned",
+              13537
+            ],
+            [
+              13025,
+              "replanned",
+              13572
+            ],
+            [
+              13085,
+              "replanned",
+              13607
+            ],
+            [
+              13145,
+              "replanned",
+              13640
+            ],
+            [
+              13205,
+              "replanned",
+              13670
+            ],
+            [
+              13265,
+              "replanned",
+              13700
+            ],
+            [
+              13325,
+              "replanned",
+              13729
+            ],
+            [
+              13385,
+              "replanned",
+              13759
+            ],
+            [
+              13445,
+              "replanned",
+              13788
+            ],
+            [
+              13505,
+              "replanned",
+              13818
+            ],
+            [
+              13565,
+              "replanned",
+              13848
+            ],
+            [
+              13625,
+              "replanned",
+              13878
+            ],
+            [
+              13685,
+              "replanned",
+              13907
+            ],
+            [
+              13745,
+              "replanned",
+              13935
+            ],
+            [
+              13805,
+              "replanned",
+              13958
+            ],
+            [
+              13865,
+              "replanned",
+              13978
+            ],
+            [
+              13925,
+              "replanned",
+              13996
+            ],
+            [
+              13985,
+              "replanned",
+              14008
+            ]
+          ]
+        },
+        {
+          "fraction_initial_AET": 0.5,
+          "delay_s": 768,
+          "start_s": 12029,
+          "hold_first_boundary_sample_s": 12797,
+          "hold_trip_s": 12900,
+          "water_above_boundary_at_start_m3": 165.46175539481442,
+          "AET_at_start_s": 767.4580159653028,
+          "initial_deadline_s": 12796,
+          "update_interval_s": 60,
+          "status": "solved",
+          "static": {
+            "ens": 14.005865463382834,
+            "peak": 143.70535350000023,
+            "gen_energy": [
+              574.7721971054668,
+              1114.2759114237774,
+              1384.1451763272764,
+              887.7696226665366,
+              1027.991214999547,
+              1279.916806679747,
+              294.424088046093,
+              592.699132788241
+            ],
+            "generation_cost_index": 5588.715093381671,
+            "generation_cost": 1117.7430186763343,
+            "load_shed_cost": 14.005865463382834,
+            "objective_cost": 1131.7488841397171,
+            "trip": 12796,
+            "reason": "scheduled_shutdown",
+            "min_water": 1134.236070461563,
+            "low_pmin": 41,
+            "cap": 0,
+            "early": false,
+            "energy": 1114.2759114237779,
+            "independent_dc_witness": {
+              "samples_checked": 18000,
+              "breakpoints": 14,
+              "breakpoint_solver_failures": [],
+              "max_input_interpolation_error_MW": 1.2887468869848817e-12,
+              "max_endpoint_equality_residual": 3.637978807091713e-12,
+              "max_endpoint_line_violation_MW": 0.0,
+              "max_endpoint_shed_bound_violation_MW": 0.0,
+              "max_all_seconds_dc_equality_residual": 3.637978807091713e-12,
+              "max_all_seconds_variable_bound_violation": 0.0,
+              "max_angle_rad": 0.9117871016785163
+            }
+          },
+          "dynamic": {
+            "ens": 4.651432590181486,
+            "peak": 79.33934935000025,
+            "gen_energy": [
+              574.7721971054668,
+              1123.6303442969797,
+              1384.1451763272764,
+              887.7696226665366,
+              1027.991214999547,
+              1279.916806679747,
+              294.424088046093,
+              592.699132788241
+            ],
+            "generation_cost_index": 5595.431589935646,
+            "generation_cost": 1119.0863179871292,
+            "load_shed_cost": 4.651432590181486,
+            "objective_cost": 1123.7377505773106,
+            "trip": 13078,
+            "reason": "scheduled_shutdown",
+            "min_water": 1103.7916735321996,
+            "low_pmin": 256,
+            "cap": 0,
+            "early": false,
+            "energy": 1123.6303442969793,
+            "independent_dc_witness": {
+              "samples_checked": 18000,
+              "breakpoints": 30,
+              "breakpoint_solver_failures": [],
+              "max_input_interpolation_error_MW": 4.320099833421409e-12,
+              "max_endpoint_equality_residual": 2.0463630789890885e-12,
+              "max_endpoint_line_violation_MW": 0.0,
+              "max_endpoint_shed_bound_violation_MW": 0.0,
+              "max_all_seconds_dc_equality_residual": 4.320099833421409e-12,
+              "max_all_seconds_variable_bound_violation": 0.0,
+              "max_angle_rad": 0.9117871016785171
+            }
+          },
+          "updates": [
+            [
+              12089,
+              "replanned",
+              12804
+            ],
+            [
+              12149,
+              "replanned",
+              12820
+            ],
+            [
+              12209,
+              "replanned",
+              12840
+            ],
+            [
+              12269,
+              "replanned",
+              12861
+            ],
+            [
+              12329,
+              "replanned",
+              12883
+            ],
+            [
+              12389,
+              "replanned",
+              12905
+            ],
+            [
+              12449,
+              "replanned",
+              12926
+            ],
+            [
+              12509,
+              "replanned",
+              12947
+            ],
+            [
+              12569,
+              "replanned",
+              12967
+            ],
+            [
+              12629,
+              "replanned",
+              12986
+            ],
+            [
+              12689,
+              "replanned",
+              13004
+            ],
+            [
+              12749,
+              "replanned",
+              13021
+            ],
+            [
+              12809,
+              "replanned",
+              13037
+            ],
+            [
+              12869,
+              "replanned",
+              13051
+            ],
+            [
+              12929,
+              "replanned",
+              13064
+            ],
+            [
+              12989,
+              "replanned",
+              13073
+            ],
+            [
+              13049,
+              "replanned",
+              13078
+            ]
+          ]
+        },
+        {
+          "fraction_initial_AET": 0.75,
+          "delay_s": 1152,
+          "start_s": 12413,
+          "hold_first_boundary_sample_s": 12797,
+          "hold_trip_s": 12900,
+          "water_above_boundary_at_start_m3": 82.67248725217723,
+          "AET_at_start_s": 383.4584997892009,
+          "initial_deadline_s": 12796,
+          "update_interval_s": 60,
+          "status": "solved",
+          "static": {
+            "ens": 33.60871420438319,
+            "peak": 231.3526783000002,
+            "gen_energy": [
+              567.5810074480287,
+              1128.4985163963331,
+              1378.3573744400821,
+              882.0824135437099,
+              1022.8395944896952,
+              1274.1057758588815,
+              291.57361736077985,
+              591.3530017581627
+            ],
+            "generation_cost_index": 5573.157598568267,
+            "generation_cost": 1114.6315197136535,
+            "load_shed_cost": 33.60871420438319,
+            "objective_cost": 1148.2402339180367,
+            "trip": 12796,
+            "reason": "scheduled_shutdown",
+            "min_water": 1109.9046342312358,
+            "low_pmin": 13,
+            "cap": 0,
+            "early": false,
+            "energy": 1128.4985163963333,
+            "independent_dc_witness": {
+              "samples_checked": 18000,
+              "breakpoints": 13,
+              "breakpoint_solver_failures": [],
+              "max_input_interpolation_error_MW": 1.6484591469634324e-12,
+              "max_endpoint_equality_residual": 2.3874235921539366e-12,
+              "max_endpoint_line_violation_MW": 0.0,
+              "max_endpoint_shed_bound_violation_MW": 0.0,
+              "max_all_seconds_dc_equality_residual": 2.3874235921539366e-12,
+              "max_all_seconds_variable_bound_violation": 0.0,
+              "max_angle_rad": 0.9065103067454227
+            }
+          },
+          "dynamic": {
+            "ens": 32.49142515060785,
+            "peak": 223.59223808333354,
+            "gen_energy": [
+              567.5810074480287,
+              1129.6158054501088,
+              1378.3573744400821,
+              882.0824135437099,
+              1022.8395944896952,
+              1274.1057758588815,
+              291.57361736077985,
+              591.3530017581627
+            ],
+            "generation_cost_index": 5573.959813751292,
+            "generation_cost": 1114.7919627502586,
+            "load_shed_cost": 32.49142515060785,
+            "objective_cost": 1147.2833879008665,
+            "trip": 12830,
+            "reason": "scheduled_shutdown",
+            "min_water": 1104.4778201217061,
+            "low_pmin": 33,
+            "cap": 0,
+            "early": false,
+            "energy": 1129.6158054501088,
+            "independent_dc_witness": {
+              "samples_checked": 18000,
+              "breakpoints": 18,
+              "breakpoint_solver_failures": [],
+              "max_input_interpolation_error_MW": 1.6827685130418635e-12,
+              "max_endpoint_equality_residual": 1.7763568394002505e-12,
+              "max_endpoint_line_violation_MW": 0.0,
+              "max_endpoint_shed_bound_violation_MW": 0.0,
+              "max_all_seconds_dc_equality_residual": 1.8243184740640572e-12,
+              "max_all_seconds_variable_bound_violation": 0.0,
+              "max_angle_rad": 0.9065103067454252
+            }
+          },
+          "updates": [
+            [
+              12473,
+              "replanned",
+              12800
+            ],
+            [
+              12533,
+              "replanned",
+              12807
+            ],
+            [
+              12593,
+              "replanned",
+              12814
+            ],
+            [
+              12653,
+              "replanned",
+              12821
+            ],
+            [
+              12713,
+              "replanned",
+              12826
+            ],
+            [
+              12773,
+              "replanned",
+              12830
+            ]
+          ]
+        },
+        {
+          "fraction_initial_AET": 0.9,
+          "delay_s": 1382,
+          "start_s": 12643,
+          "hold_first_boundary_sample_s": 12797,
+          "hold_trip_s": 12900,
+          "water_above_boundary_at_start_m3": 33.08519904338118,
+          "AET_at_start_s": 153.45863908653502,
+          "initial_deadline_s": 12796,
+          "update_interval_s": 60,
+          "status": "solved",
+          "static": {
+            "ens": 50.62850536624665,
+            "peak": 283.84977388333346,
+            "gen_energy": [
+              564.5867008715671,
+              1131.859280988081,
+              1374.8907222680646,
+              878.6760122461833,
+              1019.6520736397836,
+              1270.625210523467,
+              289.86630418988915,
+              589.2152054067741
+            ],
+            "generation_cost_index": 5559.519484533444,
+            "generation_cost": 1111.9038969066887,
+            "load_shed_cost": 50.62850536624665,
+            "objective_cost": 1162.5324022729353,
+            "trip": 12796,
+            "reason": "scheduled_shutdown",
+            "min_water": 1104.5607275545103,
+            "low_pmin": 15,
+            "cap": 0,
+            "early": false,
+            "energy": 1131.8592809880809,
+            "independent_dc_witness": {
+              "samples_checked": 18000,
+              "breakpoints": 13,
+              "breakpoint_solver_failures": [],
+              "max_input_interpolation_error_MW": 1.8189894035458565e-12,
+              "max_endpoint_equality_residual": 1.545430450278218e-12,
+              "max_endpoint_line_violation_MW": 0.0,
+              "max_endpoint_shed_bound_violation_MW": 0.0,
+              "max_all_seconds_dc_equality_residual": 1.8189894035458565e-12,
+              "max_all_seconds_variable_bound_violation": 0.0,
+              "max_angle_rad": 0.9065103067454223
+            }
+          },
+          "dynamic": {
+            "ens": 50.50709621380557,
+            "peak": 283.16502915833325,
+            "gen_energy": [
+              564.5867008715671,
+              1131.980690140522,
+              1374.8907222680646,
+              878.6760122461833,
+              1019.6520736397836,
+              1270.625210523467,
+              289.86630418988915,
+              589.2152054067741
+            ],
+            "generation_cost_index": 5559.606656483368,
+            "generation_cost": 1111.9213312966738,
+            "load_shed_cost": 50.50709621380557,
+            "objective_cost": 1162.4284275104794,
+            "trip": 12799,
+            "reason": "scheduled_shutdown",
+            "min_water": 1103.9977275511283,
+            "low_pmin": 17,
+            "cap": 0,
+            "early": false,
+            "energy": 1131.980690140522,
+            "independent_dc_witness": {
+              "samples_checked": 18000,
+              "breakpoints": 14,
+              "breakpoint_solver_failures": [],
+              "max_input_interpolation_error_MW": 9.379164112033322e-13,
+              "max_endpoint_equality_residual": 2.5579538487363607e-12,
+              "max_endpoint_line_violation_MW": 0.0,
+              "max_endpoint_shed_bound_violation_MW": 0.0,
+              "max_all_seconds_dc_equality_residual": 2.5579538487363607e-12,
+              "max_all_seconds_variable_bound_violation": 0.0,
+              "max_angle_rad": 0.906510306745424
+            }
+          },
+          "updates": [
+            [
+              12703,
+              "replanned",
+              12797
+            ],
+            [
+              12763,
+              "replanned",
+              12799
+            ]
+          ]
+        },
+        {
+          "fraction_initial_AET": 1.0,
+          "delay_s": 1535,
+          "start_s": 12796,
+          "hold_first_boundary_sample_s": 12797,
+          "hold_trip_s": 12900,
+          "water_above_boundary_at_start_m3": 0.0988869341560985,
+          "AET_at_start_s": 0.4586661141541769,
+          "status": "initial_optimization_failed",
+          "explanation": "未剩可用水量",
+          "static": null,
+          "dynamic": null
+        },
+        {
+          "fraction_initial_AET": 1.1,
+          "delay_s": 1689,
+          "start_s": 12950,
+          "hold_first_boundary_sample_s": 12797,
+          "hold_trip_s": 12900,
+          "status": "no_water_backed_start",
+          "explanation": "Boundary or protection reached before or at start; original PA network result shown, not an active dispatch.",
+          "water_above_boundary_at_start_m3": null,
+          "AET_at_start_s": null,
+          "static": null,
+          "dynamic": null
+        }
+      ]
+    }
+  }
+}

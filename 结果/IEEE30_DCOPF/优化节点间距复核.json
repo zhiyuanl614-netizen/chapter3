@@ -1,0 +1,75 @@
+{
+  "method": "re-run of saved primary code without overwriting primary results; SPD and passive only",
+  "results": {
+    "60": {
+      "status": "success",
+      "step_s": 60,
+      "physical_step_s": 1,
+      "T_s": 18000,
+      "alpha": 0.12,
+      "rho": 0.45,
+      "passive_ens_mwh": 18.886359583333295,
+      "spd_ens_mwh": 1.1043276736111103,
+      "spd_peak_mw": 13.590666666666579,
+      "alarm_s": 13403,
+      "planned_shutdown_s": 15230,
+      "elapsed_s": 2.298456907272339
+    },
+    "120": {
+      "status": "success",
+      "step_s": 120,
+      "physical_step_s": 1,
+      "T_s": 18000,
+      "alpha": 0.12,
+      "rho": 0.45,
+      "passive_ens_mwh": 18.89451791666664,
+      "spd_ens_mwh": 1.1224499999999547,
+      "spd_peak_mw": 13.602749999999759,
+      "alarm_s": 13403,
+      "planned_shutdown_s": 15230,
+      "elapsed_s": 2.033844470977783
+    },
+    "30": {
+      "status": "success",
+      "step_s": 30,
+      "physical_step_s": 1,
+      "T_s": 18000,
+      "alpha": 0.12,
+      "rho": 0.45,
+      "passive_ens_mwh": 18.88512208333328,
+      "spd_ens_mwh": 1.1474239583333785,
+      "spd_peak_mw": 13.914250000000209,
+      "alarm_s": 13403,
+      "planned_shutdown_s": 15230,
+      "elapsed_s": 2.576068639755249
+    },
+    "15": {
+      "status": "success",
+      "step_s": 15,
+      "physical_step_s": 1,
+      "T_s": 18000,
+      "alpha": 0.12,
+      "rho": 0.45,
+      "passive_ens_mwh": 18.88431270833347,
+      "spd_ens_mwh": 1.1236202083334235,
+      "spd_peak_mw": 13.940666666667028,
+      "alarm_s": 13403,
+      "planned_shutdown_s": 15230,
+      "elapsed_s": 3.8178672790527344
+    },
+    "5": {
+      "status": "success",
+      "step_s": 5,
+      "physical_step_s": 1,
+      "T_s": 18000,
+      "alpha": 0.12,
+      "rho": 0.45,
+      "passive_ens_mwh": 18.883834351852403,
+      "spd_ens_mwh": 1.1174693865740328,
+      "spd_peak_mw": 14.0309166666664,
+      "alarm_s": 13403,
+      "planned_shutdown_s": 15230,
+      "elapsed_s": 12.905990600585938
+    }
+  }
+}
